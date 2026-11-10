@@ -1,3 +1,5 @@
+[![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0.en.html)
+
 # Caeciliae chant input
 
 A [MuseScore 4](https://musescore.org) plugin for entering **Gregorian chant in square notation** with the Caeciliae font, and for importing chant from **gabc** files.
