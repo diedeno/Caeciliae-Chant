@@ -41,6 +41,10 @@ A backslash separates syllables in both lines; a word syllable that ends in `-` 
 
 To import a chant, press **Import gabc…** and choose a `.gabc` file. Tune *Line length %* in the Settings if the lines are too long or too short.
 
+A Caeciliae Tutorial.pdf file is included in the Caeciliae-0.9.9.zip archive.
+
+Reference sheets for this font are available at: https://forum.musicasacra.com/forum/discussion/3001/caeciliae-v0.9.9-is-out...
+
 ## Limitations
 
 - The exact position of the custos at the end of a line and the final barline depend on the page settings; correct them by hand if needed.
