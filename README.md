@@ -21,7 +21,7 @@ You type short neume codes and the words below them (or import a `.gabc` file). 
 ## Requirements
 
 - MuseScore 4 (the plugin uses the QML plugin API).
-- The Caeciliae fonts, *Caeciliae* and *Caeciliae Staffless* (SIL Open Font License), installed on your system.
+- The Caeciliae fonts, *Caeciliae* and *Caeciliae Staffless* (SIL Open Font License), installed on your system. (http://www.marello.org/projects/caeciliae)
 - A score with a four-line staff and no visible clef, key signature, time signature or barlines. Use the supplied template `Caeciliae-template.mscz`.
 
 ## Installation
@@ -54,4 +54,9 @@ Copyright (c) 2026 Diego Denolf (graffesmusic).
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. See [https://www.gnu.org/licenses/](https://www.gnu.org/licenses/).
 
-The Caeciliae fonts have their own licence (SIL Open Font License). gabc files and the scores you make from them have the licence of their source.
+The Caeciliae fonts are licensed under the SIL Open Font License, Version 1.1. Copyright (c) 2008-2010, Oblates of St. Joseph (http://www.marello.org/projects/caeciliae),
+with Reserved Font Name Caeciliae.
+
+Gregorio and gabc file format by The Gregorio project, with GLPv3 license.
+
+gabc files and the scores you make from them have the licence of their source.
