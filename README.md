@@ -4,7 +4,7 @@
 
 A [MuseScore 4](https://musescore.org) plugin for entering **Gregorian chant in square notation** with the Caeciliae font, and for importing chant from **gabc** files.
 
-![icon](caeciliae-chant-ms4.png)
+![icon](screenshot-caeciliae.png)
 
 You type short neume codes and the words below them (or import a `.gabc` file). The plugin builds the score: one hidden note per syllable, with the neume as the first lyric line and the word syllable as the second. MuseScore does the spacing, the system breaks and the page layout, so the result is an ordinary MuseScore score that you can print, export and edit.
 
