@@ -45,6 +45,8 @@ A Caeciliae Tutorial.pdf file is included in the Caeciliae-0.9.9.zip archive.
 
 Reference sheets for this font are available at: https://forum.musicasacra.com/forum/discussion/3001/caeciliae-v0.9.9-is-out...
 
+Read the Getting started manual https://github.com/diedeno/Caeciliae-Chant/blob/main/Caeciliae_chant_input_manual-v062.pdf
+
 ## Limitations
 
 - The exact position of the custos at the end of a line and the final barline depend on the page settings; correct them by hand if needed.
